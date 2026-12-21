@@ -13,3 +13,4 @@
 - Document static vs dynamic spirit types
 - Add scoring formula details to README
 - Document timer pressure mechanics
+- Add development notes section to README
