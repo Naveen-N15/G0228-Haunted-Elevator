@@ -11,3 +11,4 @@
 - Document shaft dodge mechanics in README
 - Add elevator panel interaction notes
 - Document static vs dynamic spirit types
+- Add scoring formula details to README
