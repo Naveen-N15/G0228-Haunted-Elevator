@@ -6,3 +6,4 @@
 - Document HUD state tracking and sanity system
 - Add audio SFX notes to README
 - Document restart and win/lose states
+- Add browser compatibility note to README
