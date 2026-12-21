@@ -9,3 +9,4 @@
 - Add browser compatibility note to README
 - Add G0228 horror genre metadata to README
 - Document shaft dodge mechanics in README
+- Add elevator panel interaction notes
