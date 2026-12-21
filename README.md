@@ -8,3 +8,4 @@
 - Document restart and win/lose states
 - Add browser compatibility note to README
 - Add G0228 horror genre metadata to README
+- Document shaft dodge mechanics in README
