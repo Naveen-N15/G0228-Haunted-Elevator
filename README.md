@@ -3,3 +3,4 @@
 - Document Level 1 two-step objective in README
 - Document Level 2 dual targets and dynamic hazards
 - Add keyboard shortcut reference to README
+- Document HUD state tracking and sanity system
