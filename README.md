@@ -4,3 +4,4 @@
 - Document Level 2 dual targets and dynamic hazards
 - Add keyboard shortcut reference to README
 - Document HUD state tracking and sanity system
+- Add audio SFX notes to README
