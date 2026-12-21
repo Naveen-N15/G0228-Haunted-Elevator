@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haunted Elevator — Horror G0228</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="top-bar">
+      <div class="title-group">
+        <span class="badge">HORROR // G0228</span>
+        <h1>HAUNTED ELEVATOR</h1>
+      </div>
+      <div class="controls-bar">
+        <button id="muteBtn" class="btn btn-secondary" type="button">Sound: ON</button>
+        <button id="restartBtn" class="btn btn-primary" type="button">Restart</button>
+      </div>
+    </header>
+
+    <main class="canvas-wrap">
+      <canvas id="gameCanvas" width="900" height="600"></canvas>
+    </main>
+
+    <footer class="help-bar">
+      <span><strong>Choose Floor:</strong> Keys <code>1–7</code> or click shaft buttons</span>
+      <span><strong>Dodge in Shaft:</strong> <code>A / D</code> or <code>← / →</code></span>
+      <span><strong>Step Floor:</strong> <code>W / S</code> or <code>↑ / ↓</code></span>
+      <span><strong>Restart:</strong> <code>R</code></span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
