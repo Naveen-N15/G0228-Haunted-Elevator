@@ -12,3 +12,4 @@
 - Add elevator panel interaction notes
 - Document static vs dynamic spirit types
 - Add scoring formula details to README
+- Document timer pressure mechanics
