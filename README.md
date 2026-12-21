@@ -14,3 +14,4 @@
 - Add scoring formula details to README
 - Document timer pressure mechanics
 - Add development notes section to README
+- Add license and credits section to README
