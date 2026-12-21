@@ -7,3 +7,4 @@
 - Add audio SFX notes to README
 - Document restart and win/lose states
 - Add browser compatibility note to README
+- Add G0228 horror genre metadata to README
