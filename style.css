@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at 50% 20%, #1a1625 0%, #09080d 75%);
+  color: #e6e1ef;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.game-shell {
+  width: 100%;
+  max-width: 940px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(20, 17, 29, 0.9);
+  border: 1px solid #352c4a;
+  border-radius: 10px;
+  padding: 10px 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.12);
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+h1 {
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  color: #f3ecff;
+}
+
+.controls-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 7px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #8b2635;
+  color: #fff;
+  border: 1px solid #c44558;
+}
+
+.btn-primary:hover {
+  background: #a52f41;
+}
+
+.btn-secondary {
+  background: #241e33;
+  color: #d6cde6;
+  border: 1px solid #41365c;
+}
+
+.btn-secondary:hover {
+  background: #302845;
+}
+
+.canvas-wrap {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #352c4a;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+  background: #07060a;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.help-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  background: rgba(20, 17, 29, 0.85);
+  border: 1px solid #2e2640;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 12px;
+  color: #b7accb;
+}
+
+code {
+  background: #251f36;
+  color: #ffd166;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: Consolas, monospace;
+}
